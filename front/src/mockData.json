@@ -183,8 +183,8 @@
     },
     {
       "id": 17,
-      "title": "am-am",
-      "link": "https://uliton.github.io/amam/",
+      "title": "am am",
+      "link": "https://amam.one/",
       "role": "Full-Stack Developer",
       "description": "Built and deployed a shared feeding tracker for families. The app supports multiple family groups and lets family administrators manage who can view, add, or edit feeding records. It gives caregivers a shared feeding history and statistics.",
       "technologies": [
